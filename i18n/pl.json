@@ -1,6 +1,7 @@
 {
 	"@metadata": {
 		"authors": [
+			"PanWor",
 			"Sp5uhe"
 		]
 	},
@@ -8,7 +9,7 @@
 	"commentbox-intro": "== Dodawanie komentarza... ==\nMasz komentarz na tej stronie? Dodaj ten komentarz lub <span class=\"plainlinks\">[{{fullurl:{{FULLPAGENAME}}|action=edit}} wyedytuj treść strony]</span>.",
 	"commentbox-savebutton": "Zapisz komentarz",
 	"commentbox-name": "Imię i nazwisko",
-	"commentbox-name-explanation": "<small>(Podpowiedź – jeśli [[Special:UserLogin|się zalogujesz]] nie będziesz musiał wypełniać podpisu ręcznie)</small>",
+	"commentbox-name-explanation": "<small>(Podpowiedź: jeśli [[Special:UserLogin|się zalogujesz]], nie będziesz musieć wypełniać podpisu ręcznie)</small>",
 	"commentbox-log": "Nowe komentarze",
 	"commentbox-first-comment-heading": "== Komentarze ==",
 	"commentbox-regex": "/\\n==\\s*Komentarze\\s*==\\s*\\n/i",
