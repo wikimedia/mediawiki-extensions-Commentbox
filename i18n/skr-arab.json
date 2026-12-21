@@ -1,0 +1,19 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"commentbox-desc": "خاص صفحیاں وچ تبصرہ ڈبہ رلیندی ہے",
+	"commentbox-intro": "== تبصرہ رلاؤ... ==\nتُہاݙا ایں صفحے تے تبصرہ ہے؟ اتھاں رلاؤ یا <span class=\"plainlinks\">[{{fullurl:{{FULLPAGENAME}}|action=edit}} صفحہ براہ راست سودھو]</span>۔",
+	"commentbox-savebutton": "تبصرہ سانبھو",
+	"commentbox-name": "ناں:",
+	"commentbox-name-explanation": "<small>(ٹپ: جے تساں [[Special:UserLogin|log in]] کریندے وے، تاں تُہاکوں اتھاں اپݨا ناں دستی طور تے کائنی بھروݨا پوسی)</small>",
+	"commentbox-log": "نویں تبصرے",
+	"commentbox-first-comment-heading": "تبصرے",
+	"commentbox-regex": "/==\\s*تبصرے\\s*==\\s*/i",
+	"commentbox-errorpage-title": "تبصرہ بݨاوݨ ویلے غلطی",
+	"commentbox-error-page-nonexistent": "ایہ صفحہ موجود کائنی!",
+	"commentbox-error-namespace": "ایں ناں تھاں وچ تبصرے دی اجازت کائنی!",
+	"commentbox-error-empty-comment": "خالی تبصرے دی اجازت کائنی!"
+}
